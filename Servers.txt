@@ -1,8 +1,4 @@
-vless://167cb299-419e-468f-959f-d512b9a3ff79@cloudflare-dns.com:443?path=%2Fgalaxy-tunnel&security=tls&encryption=none&insecure=0&host=qu.vpnet.de5.net&fp=chrome&type=ws&allowInsecure=0&sni=qu.vpnet.de5.net#VLESS%201%F0%9F%8C%90
-
-vless://0f73b5df-10eb-404f-8b41-393c36df5a5e@example.com:443?path=%2Fgalaxy-tunnel&security=tls&encryption=none&insecure=0&host=cloud.galax.cc.cd&fp=edge&type=ws&allowInsecure=0&sni=cloud.galax.cc.cd#VLESS%202%F0%9F%8C%90
-
-vless://40773617-b95b-4f47-9f00-6a1f6137fa4e@cloudflare-dns.com:443?path=%2Fgalaxy-tunnel&security=tls&encryption=none&insecure=0&host=privacy.bbroot.com&fp=chrome&type=ws&allowInsecure=0&sni=privacy.bbroot.com#VLESS%203%F0%9F%8C%90
-
-vless://1aa33560-4aa4-4fc7-9228-0d3c69940e22@x.com:443?path=%2Fgalaxy-tunnel&security=tls&encryption=none&insecure=0&host=galaxy.mytunnel.org&fp=chrome&type=ws&allowInsecure=0&sni=galaxy.mytunnel.org#VLESS%204%F0%9F%8C%90
-vless://499781a6-5d19-4179-910f-f78a6ce28689@cloudflareaccess.com:443?path=%2Fgalaxy-tunnel&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&insecure=0&host=pub.orezero.de5.net&fp=random&type=ws&allowInsecure=0&sni=pub.orezero.de5.net#VLESS%205%F0%9F%8C%90
+vless://96ee38b7-0eaf-4266-8276-f708d76382dd@www.visa.com:443?path=%2Fgalaxy-tunnel%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=xray.galaxy-tunnel.top&type=ws&allowInsecure=0&sni=xray.galaxy-tunnel.top#GT%20TUNNEL%201%E2%84%A2
+vless://7c7bedd0-fde6-4fa3-97c4-d68ff140a55b@www.visa.com.sg:443?path=%2Fgalaxy-tunnel%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=top.galaxy-tunnel.top&type=ws&allowInsecure=0&sni=top.galaxy-tunnel.top#GT%20TUNNEL%202%E2%84%A2
+vless://151f520b-c9cb-42ae-8095-ca32c38e4bbf@www.visa.com:443?path=%2Fgalaxy-tunnel%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=quic.galaxy-tunnel.top&type=ws&allowInsecure=0&sni=quic.galaxy-tunnel.top#GT%20TUNNEL%203%E2%84%A2
+vless://2b59896d-9501-4197-8f45-fbbd8249dbae@www.visa.com:443?path=%2Fgalaxy-tunnel%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=xyz.galaxy-tunnel.top&type=ws&allowInsecure=0&sni=xyz.galaxy-tunnel.top#GT%20TUNNEL%204%E2%84%A2
