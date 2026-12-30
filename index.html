@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Background</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      /* နောက်ခံ အရောင်ပြေး (ဒီနေရာမှာ ကြိုက်တဲ့အရောင် ပြောင်းလို့ရပါတယ်) */
+      background: linear-gradient(-45deg, #0f172a, #1e1b4b, #0c4a6e, #134e4a);
+      background-size: 400% 400%;
+      animation: gradientMove 15s ease infinite;
+      position: relative;
+      font-family: sans-serif;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* မျောနေတဲ့ အလင်းစက်လေးများ */
+    .particles {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .particle {
+      position: absolute;
+      bottom: -20px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 0 12px rgba(255, 255, 255, 0.25);
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.7;
+      }
+      80% {
+        opacity: 0.5;
+      }
+      100% {
+        transform: translateY(-110vh) scale(0.5);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="particles" id="particles"></div>
+
+  <script>
+    const container = document.getElementById('particles');
+    const particleCount = 35;
+
+    for (let i = 0; i < particleCount; i++) {
+      const dot = document.createElement('div');
+      dot.className = 'particle';
+
+      const size = Math.random() * 8 + 3; // အရွယ်အစား 3px မှ 11px
+      dot.style.width = `${size}px`;
+      dot.style.height = `${size}px`;
+      dot.style.left = `${Math.random() * 100}%`;
+      dot.style.animationDuration = `${Math.random() * 12 + 10}s`;
+      dot.style.animationDelay = `${Math.random() * 10}s`;
+
+      container.appendChild(dot);
+    }
+  </script>
+</body>
+</html>
